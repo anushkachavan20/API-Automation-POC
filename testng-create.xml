@@ -1,0 +1,14 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Create Booking Suite">
+
+    <listeners>
+        <listener class-name="io.qameta.allure.testng.AllureTestNg"/>
+    </listeners>
+
+    <test name="Create Booking Test">
+        <classes>
+            <class name="com.api.automation.tests.CreateBookingTest"/>
+        </classes>
+    </test>
+
+</suite>
